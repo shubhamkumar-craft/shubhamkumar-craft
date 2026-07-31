@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Shubham, a Frontend developer.
+I am Shubham, a Web developer.
 
 Crafting Design into code.
 
