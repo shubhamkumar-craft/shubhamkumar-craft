@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Shubham, a Web developer.
+I am Shubham, a Fullstack developer.
 
 Crafting Design into code.
 
